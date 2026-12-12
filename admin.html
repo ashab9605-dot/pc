@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sabu Admin</title><link rel="icon" href="assets/logo.svg"><script>try{if(sessionStorage.getItem("sabu-auth")!=="1")location.replace("login.html")}catch(e){location.replace("login.html")}</script><link rel="stylesheet" href="css/admin.css"></head>
+<body><header><img src="assets/logo.svg" width="26" height="26" alt=""><b>Sabu · Admin</b><span id="st">Edits save automatically</span><span class="sp"></span>
+<select id="pg"><option value="index.html">Home page</option><option value="projects.html">Projects page</option><option value="inquiry.html">Start a project page</option></select>
+<button id="ex">⬇ Export site-data.js</button><button id="im">⬆ Import</button><button id="rs">↺ Reset</button><a href="index.html" target="_blank">Open site ↗</a><button id="lo">Log out</button><input id="imf" type="file" accept=".js,.json" hidden></header>
+<main><aside id="ed"></aside><iframe id="pv" src="index.html" title="Live preview"></iframe></main>
+<datalist id="fn"><option>Bricolage Grotesque<option>Space Grotesk<option>Syne<option>Outfit<option>Manrope<option>DM Serif Display<option>Playfair Display<option>Newsreader<option>Fraunces<option>Lora<option>Inter<option>Roboto Flex<option>Poppins<option>Anek Malayalam<option>Manjari<option>Noto Sans Malayalam</datalist>
+<script src="data/site-data.js"></script><script src="js/admin.js"></script></body></html>

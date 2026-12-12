@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin login | Sabu</title><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="css/admin.css"></head>
+<body class="lg"><form id="f" class="box" autocomplete="off">
+<img src="assets/logo.svg" width="64" height="64" alt="Sabu logo"><h1>Admin login</h1><p>Sign in to edit your website.</p>
+<label>Username / ID<input id="u" autocomplete="username" required autofocus></label>
+<label>Password<input id="p" type="password" autocomplete="current-password" required></label>
+<div id="e" role="alert"></div><button>Sign in →</button><a href="index.html">← Back to website</a></form>
+<script src="data/site-data.js"></script>
+<script>
+const A=(()=>{try{const s=JSON.parse(localStorage.getItem('suriyn-data')||'null');if(s&&s.v===SITE_DEFAULT._v)return s.d.admin}catch(e){}return SITE_DEFAULT.admin})();
+f.onsubmit=e=>{e.preventDefault();if(u.value.trim()===A.user&&p.value===A.pass){try{sessionStorage.setItem('sabu-auth','1')}catch(x){}location.href='admin.html'}else{document.getElementById('e').textContent='Incorrect ID or password.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake')}};
+</script></body></html>
